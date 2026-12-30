@@ -8,5 +8,5 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/WiFiGUY512/aeolus-homeassistant-integration/issues",
   "requirements": [],
-  "version": "0.438.3"
+  "version": "0.438.4"
 }
